@@ -1,0 +1,1 @@
+{"back":1000,"format":"FJSP_WEIGHTED_ACTIVE_ENDPOINTS_V1","front":89,"horizon":2019,"instance":"fjsp/dpp11a","instance_sha256":"71dc0be1c8f362f861a21cecaba16ffe2945f30c44307f5270dcd54aadd0b92b","node_limit":3000000000,"raw_sha256":"d1316c3c5e6de4025d4409cdede7cfee36c2339c5671aa8662bd0ae193eaa4c3","weights":[100,100,100,101,100,100,100,102],"window":560}

@@ -1,0 +1,1 @@
+{"format":"FJSP_HORIZON_IDLE_WINDOWS_V1","horizon":516,"instance":"fjsp/abz8_rdata","instance_sha256":"306d6c17ea6f45bdc281c5a930193afbec449ac64e1bedc366709a92c8e5a66a","node_limit":700000000000,"raw_sha256":"0ea31285b66bfec108a905a0919cd405cd2ae761d2470de1247653e089e89dc1","windows":[{"idle_budget":61,"length":258},{"idle_budget":92,"length":258}]}
