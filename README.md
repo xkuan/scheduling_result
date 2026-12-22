@@ -2,7 +2,7 @@
 
 The reference is the public benchmark snapshot of 17 October 2026 (UTC+8). The main study covers 376 JSP and 336 FJSP instances. The separate SDST-HUdata comparison uses the published bounds in the manuscript's setup-time table.
 
-The local results include all available verified schedules and certificate-backed bounds that strictly improve the reference, across runs and projects. Results that merely match or fall short of values reported publicly before the snapshot date, but not yet entered in the records, are not counted. They are listed under [Results not counted](#results-not-counted). Each instance contributes at most one result per direction. The manuscript's main experiment uses a narrower set of runs.
+The local results include all available verified schedules and certificate-backed bounds that strictly improve the reference, across runs and projects. Results that merely match or fall short of values reported publicly before the snapshot date, but not yet entered in the records, are not counted. Each instance contributes at most one result per direction. The manuscript's main experiment uses a narrower set of runs.
 
 Further results have appeared since the snapshot. To the best of our knowledge, most of the reported bounds remain best known or tied for best known. All counts here use the fixed reference.
 
@@ -19,12 +19,10 @@ A gap closes when our schedule meets a valid lower bound from the snapshot, from
 
 ## Files
 
-The tables cover both archives. The main archive contains 80 schedules, of which 77 are counted above, and 34 lower-bound certificates. The separate supplement, `mk13-proof.zip`, contains the Mk13 lower-bound certificate and its model. Extract both archives into the same directory for the full collection.
+The tables link to the 77 schedules and 34 lower-bound certificates counted above. The `UB/` folder also holds our schedules for `dmu16`, `behnke60`, and `mk13`, which are not counted under the rule above.
 
 - `UB/` contains machine orders and makespans. IDs start at zero. JSP operations follow job order, then route order. Flexible operations use the original operation IDs. SDST setups are anticipatory.
-- `LB/` contains certificates excluding makespan LB − 1. JSP files contain integer tariffs. Flexible files contain replay parameters, load and conflict data, or a VIPR proof. SDST files partition the routing proof across numbered gzip files. Replay specifications require exhaustive verification. Checker software is omitted.
-
-After extracting the supplement, to reconstruct the Mk13 proof, run `cat LB/fjsp/mk13/382.vipr.zst.* | zstd -dc > mk13.vipr` from the repository root.
+- `LB/` contains certificates excluding makespan LB − 1. JSP files contain integer tariffs. Flexible files contain replay parameters or load and conflict data. SDST files partition the routing proof across numbered gzip files. Replay specifications require exhaustive verification. Checker software is omitted.
 
 ## JSP
 
@@ -123,13 +121,3 @@ After extracting the supplement, to reconstruct the Mk13 proof, run `cat LB/fjsp
 | `la13_sdst` | 1065 | 1172 | [1163](LB/fjsp_sdst/la13_sdst/) | [1163](UB/fjsp_sdst/la13_sdst.json) |
 | `la14_sdst` | 1125 | 1234 | [1217](LB/fjsp_sdst/la14_sdst/) | [1217](UB/fjsp_sdst/la14_sdst.json) |
 | `la15_sdst` | 1153 | 1258 | [1229](LB/fjsp_sdst/la15_sdst/) | [1229](UB/fjsp_sdst/la15_sdst.json) |
-
-## Results not counted
-
-These results improve the snapshot table, but values at least as good had been reported publicly before the snapshot date. Their files remain in the archives.
-
-| Instance | Snapshot LB | Snapshot UB | Our LB | Our UB | Reason |
-|---|---:|---:|---:|---:|---|
-| `dmu16` | 3734 | 3750 | — | [3744](UB/jsp/dmu16.json) | The same makespan was reported publicly on 12 October 2026. |
-| `behnke60` | 397 | 402 | — | [398](UB/fjsp/behnke60.json) | A schedule with makespan 397 was reported publicly on 12 October 2026. |
-| `mk13` | 382 | 390 | 383 (supplement) | [383](UB/fjsp/mk13.json) | The optimum of 383 was reported publicly on 12 October 2026 and confirmed on 14 October. |
