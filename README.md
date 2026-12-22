@@ -19,7 +19,7 @@ A gap closes when our schedule meets a valid lower bound from the snapshot, from
 
 ## Files
 
-The tables link to the 77 schedules and 34 lower-bound certificates counted above. The `UB/` folder also holds our schedules for `dmu16`, `behnke60`, and `mk13`, which are not counted under the rule above.
+The tables link to the 77 schedules and 34 lower-bound certificates counted above. The `UB/` folder also holds our schedules for `la09_sdst` (984) and `la12_sdst` (1062), marked with an asterisk below. They match the published upper bounds and attain our lower bounds, so they complete the two closures but are not counted as lower UBs. It also holds our schedules for `dmu16`, `behnke60`, and `mk13`, which are not counted under the rule above.
 
 - `UB/` contains machine orders and makespans. IDs start at zero. JSP operations follow job order, then route order. Flexible operations use the original operation IDs. SDST setups are anticipatory.
 - `LB/` contains certificates excluding makespan LB − 1. JSP files contain integer tariffs. Flexible files contain replay parameters or load and conflict data. SDST files partition the routing proof across numbered gzip files. Replay specifications require exhaustive verification. Checker software is omitted.
@@ -115,9 +115,11 @@ The tables link to the 77 schedules and 34 lower-bound certificates counted abov
 | `la06_sdst` | 864 | 945 | [943](LB/fjsp_sdst/la06_sdst/) | [943](UB/fjsp_sdst/la06_sdst.json) |
 | `la07_sdst` | 762 | 902 | [893](LB/fjsp_sdst/la07_sdst/) | [893](UB/fjsp_sdst/la07_sdst.json) |
 | `la08_sdst` | 845 | 940 | [937](LB/fjsp_sdst/la08_sdst/) | [937](UB/fjsp_sdst/la08_sdst.json) |
-| `la09_sdst` | 878 | 984 | [984](LB/fjsp_sdst/la09_sdst/) | — |
+| `la09_sdst` | 878 | 984 | [984](LB/fjsp_sdst/la09_sdst/) | [984](UB/fjsp_sdst/la09_sdst.json)* |
 | `la11_sdst` | 1104 | 1232 | [1216](LB/fjsp_sdst/la11_sdst/) | [1216](UB/fjsp_sdst/la11_sdst.json) |
-| `la12_sdst` | 960 | 1062 | [1062](LB/fjsp_sdst/la12_sdst/) | — |
+| `la12_sdst` | 960 | 1062 | [1062](LB/fjsp_sdst/la12_sdst/) | [1062](UB/fjsp_sdst/la12_sdst.json)* |
 | `la13_sdst` | 1065 | 1172 | [1163](LB/fjsp_sdst/la13_sdst/) | [1163](UB/fjsp_sdst/la13_sdst.json) |
 | `la14_sdst` | 1125 | 1234 | [1217](LB/fjsp_sdst/la14_sdst/) | [1217](UB/fjsp_sdst/la14_sdst.json) |
 | `la15_sdst` | 1153 | 1258 | [1229](LB/fjsp_sdst/la15_sdst/) | [1229](UB/fjsp_sdst/la15_sdst.json) |
+
+\* Matches the published upper bound; not counted as an improvement.
